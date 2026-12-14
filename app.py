@@ -32,6 +32,8 @@ def xem_gio_hang():
             so_luong = gio_hang[m["ma"]]
             thanh_tien = m["gia"] * so_luong
             tong_tien += thanh_tien
+            
+            print(f"{m['ten']} - Số lượng: {so_luong} - Thành tiền: {thanh_tien}")
 
     return tong_tien
 
